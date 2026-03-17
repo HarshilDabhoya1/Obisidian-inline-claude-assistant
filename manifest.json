@@ -1,0 +1,9 @@
+{
+  "id": "claude-inline-assistant",
+  "name": "Claude Inline Assistant",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Inline AI assistant powered by Claude. Select text and rewrite, summarize, expand, or explain it using Anthropic's Claude API.",
+  "author": "Harshil",
+  "isDesktopOnly": false
+}

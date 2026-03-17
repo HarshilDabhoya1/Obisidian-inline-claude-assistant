@@ -1,0 +1,27 @@
+/* Claude Inline Assistant Styles */
+
+.claude-assistant-loading {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 8px;
+  background-color: var(--background-modifier-message);
+  border-radius: 4px;
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+.claude-assistant-loading .spinner {
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--text-faint);
+  border-top-color: var(--interactive-accent);
+  border-radius: 50%;
+  animation: claude-spin 0.6s linear infinite;
+}
+
+@keyframes claude-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
